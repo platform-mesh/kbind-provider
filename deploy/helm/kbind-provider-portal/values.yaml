@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/platform-mesh/kbind-provider-portal
   pullPolicy: IfNotPresent
-  tag: "@sha256:8a97b8e60924094fe7cd6fb91abac9acab9ca789804745c279c3f05ad9ed9362"
+  tag: "@sha256:ae61e40878001d036f1cb5126a047a5a64425759daaed2288b8437e79cbe5173"
 
 imagePullSecrets: []
 nameOverride: ""
