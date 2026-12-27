@@ -9,7 +9,7 @@ image:
   # -- Image pull policy
   pullPolicy: IfNotPresent
   # -- Image tag. Defaults to the chart appVersion.
-  tag: "@sha256:fc44969df8702f3d61e2c97bc4f7f13890524c537bcb245befdd533eeb529fc8"
+  tag: "@sha256:eaf41bcbc2dcd06e2b96f12cec7eeacc4650b75d6a712feb2cb31fdf204369a6"
 
 # -- Secrets for pulling images from a private registry
 imagePullSecrets: []
